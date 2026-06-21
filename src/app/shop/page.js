@@ -26,7 +26,7 @@ export default function Shop() {
   return (
     <main className="animate-fade-in" style={{ padding: '2rem 0' }}>
       <h1 className="text-metallic" style={{ fontSize: '3rem', marginBottom: '2rem' }}>Shop Collection</h1>
-      
+
       <div className="card-grid">
         {products.length === 0 ? (
           <p style={{ color: 'var(--text-secondary)' }}>No active products found.</p>
